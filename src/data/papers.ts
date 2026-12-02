@@ -59,6 +59,7 @@ export const papers: Paper[] = [
     acceptedYear: 2026,
     tags: ["Code Agents"],
     status: "accepted",
+    pdfFile: "swe-openharmony-preprint.pdf",
   },
   {
     id: "run-less-issta-2026",
