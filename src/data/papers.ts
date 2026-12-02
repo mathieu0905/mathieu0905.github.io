@@ -52,6 +52,15 @@ function titleFromFilename(pdfFile: string) {
 
 export const papers: Paper[] = [
   {
+    id: "swe-openharmony-aaai-2027",
+    title: "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
+    venue: "AAAI",
+    year: 2027,
+    acceptedYear: 2026,
+    tags: ["Code Agents"],
+    status: "accepted",
+  },
+  {
     id: "run-less-issta-2026",
     title: "To Run or Not to Run: Analyzing the Cost-Effectiveness of Code Execution in LLM-Based Program Repair",
     venue: "ISSTA",

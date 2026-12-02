@@ -15,6 +15,7 @@ export type NewsItem =
     };
 
 export const news: NewsItem[] = [
+  { type: "paper", date: "2026.12", paperId: "swe-openharmony-aaai-2027" },
   {
     type: "other",
     date: "2026.10",
